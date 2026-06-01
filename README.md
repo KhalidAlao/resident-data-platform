@@ -1,6 +1,6 @@
-# Hillingdon Resident Services Data Platform
+# Resident Services Data Platform
 
-An Azure-style data engineering placement project that simulates how a council could ingest, validate, transform and publish operational data for reporting.
+An Azure-style data engineering  project that simulates how a council could ingest, validate, transform and publish operational data for reporting.
 
 ## What this project demonstrates
 - Python ETL pipeline design
@@ -62,16 +62,6 @@ The pipeline produces:
 - data quality reports in `outputs/data_quality_reports/`
 - run logs in `outputs/pipeline_run_logs/`
 
-## Interview talking points
-- Built an end-to-end ETL pipeline using Python and SQL concepts
-- Applied validation rules to improve data reliability
-- Structured the project to mirror Azure Data Factory, Databricks and Synapse workflows
-- Added tests and documentation for maintainability and handover
-
-## CV bullet points
-- Built an Azure-style data pipeline to ingest, clean and transform resident services data for operational reporting using Python, pandas and SQL.
-- Implemented data quality checks for duplicates, missing values and invalid status codes, improving reliability of downstream reporting tables.
-- Documented the end-to-end workflow and added tests plus CI scaffolding to support maintainability, troubleshooting and team handover.
 
 ## Sample datasets
 - `resident_requests.csv`
@@ -81,5 +71,4 @@ The pipeline produces:
 - `ward_lookup.csv`
 - `status_codes.csv`
 
-## Notes
-This repository is designed as a placement-ready portfolio project. The Azure resources are starter templates and can be extended to deploy into a real tenant.
+
