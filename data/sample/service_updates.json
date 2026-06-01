@@ -1,0 +1,22 @@
+[
+  {
+    "request_id":2001,
+    "resident_id":506,
+    "service_code":"GDN",
+    "ward_code":"W1",
+    "channel":"Web",
+    "status":"Resolved",
+    "request_date":"2026-01-02",
+    "resolved_date":"2026-01-07"
+  },
+  {
+    "request_id":2002,
+    "resident_id":507,
+    "service_code":"BIN",
+    "ward_code":"W4",
+    "channel":"Email",
+    "status":"New",
+    "request_date":"2026-01-04",
+    "resolved_date":null
+  }
+]

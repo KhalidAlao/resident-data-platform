@@ -1,0 +1,5 @@
+status_code,description
+New,New request
+In Progress,Work in progress
+Resolved,Issue resolved
+Closed,Closed after completion
